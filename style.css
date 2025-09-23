@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-clear: #fff;
+  --color-green: #596d48;
+  --spacing: 40px;
+}
+
+@import url(https://fonts.bunny.net/css?family=akshar:400,700);
+
+@font-face {
+  font-family: 'Norsebold';
+  src: url('font/norse/Norsebold.otf') format('opentype');
+}
+
+html {
+  font-family: 'Akshar', serif;
+}
+
+h1 {
+  color: var(--color-clear);
+  font-family: Norsebold, sans-serif;
+  font-size: 4rem;
+  padding: 0.5em 0;
+  top: 20%;
+  position: relative;
+}
+
+body {
+  background-color: #0a0a0a;
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+#head {
+  background: url('img/robin-benzrihem-4ZtYoQavCVI-unsplash.jpg') no-repeat 100%;
+  flex-basis: 40%;
+  text-align: center;
+  position: relative;
+}
+
+#head div {
+  background-color: rgba(10, 10, 10, 0.7);
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  top: 20%;
+  position: relative;
+  gap: 10px;
+}
+
+#head .logo {
+  height: 88px;
+}
+
+#head p,
+#head a {
+  color: var(--color-clear);
+}
+
+#head p {
+  font-size: .7rem;
+  position: absolute;
+  bottom: 10px;
+  text-align: center;
+  width: 100%;
+  /* background: linear-gradient(0deg,rgba(10, 3, 3, 1) 0%, rgba(0, 0, 0, 0.5) 70%, rgba(255, 255, 255, 0) 100%); */
+}
+
+#container {
+  background-color: #f9fafb;
+  display: flex;
+  flex-basis: 60%;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#container p,
+#container legend {
+  font-size: 1.2rem;
+}
+
+#container p {
+  margin: 0 var(--spacing) var(--spacing);
+}
+
+fieldset {
+  background-color: #fff;
+  outline: none;
+  border: none;
+  overflow: hidden;
+  padding: var(--spacing);
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+  margin-bottom: var(--spacing);
+}
+
+fieldset div {
+  float: left;
+  width: 40%;
+  margin-right: var(--spacing);
+  margin-bottom: 20px;
+}
+fieldset label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+fieldset input {
+  width: 100%;
+  padding: 5px 8px;
+  border: 1px solid #E5E7EB;
+  border-radius: 5px;
+}
+
+input:invalid {
+  border-color: crimson;
+}
+
+input:focus {
+  border-color: darkblue;
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+}
+
+legend {
+  float: left;
+  margin-bottom: var(--spacing);
+}
+
+legend + div {
+  clear: left;
+}
+
+button {
+  background-color: var(--color-green);
+  border: none;
+  border-radius: 5px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+  color: #fef;
+  display: block;
+  margin: 0 var(--spacing) 20px;
+  line-height: 2rem;
+  padding: 0 40px;
+}
+
+span {
+  font-size: 0.8rem;
+  margin: 0 var(--spacing);
+}
+
+span a {
+  color: var(--color-green);
+  font-weight: 700;
+  text-decoration: none;
+}
+
